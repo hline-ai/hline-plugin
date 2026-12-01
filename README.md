@@ -24,7 +24,7 @@
 대화창에서 한 줄:
 
 ```
-/plugin install hline --marketplace johnjae/hline-plugin
+/plugin install hline --marketplace hline-ai/hline-plugin
 ```
 
 설치되면 바로 적용됩니다. 도구가 안 보이면 `/reload-plugins`(요청하면 `/reload-plugins --force`).
@@ -33,7 +33,7 @@
 터미널에서 미리 끝내 두려면:
 
 ```bash
-claude plugin install hline --marketplace johnjae/hline-plugin
+claude plugin install hline --marketplace hline-ai/hline-plugin
 claude mcp login plugin:hline:hline
 ```
 
@@ -49,7 +49,7 @@ claude mcp login plugin:hline:hline
 ### Codex CLI
 
 ```bash
-codex plugin marketplace add johnjae/hline-plugin
+codex plugin marketplace add hline-ai/hline-plugin
 codex plugin add hline@hline
 codex mcp login hline
 ```
@@ -59,13 +59,13 @@ codex mcp login hline
 ### Grok Build
 
 ```bash
-grok plugin install https://github.com/johnjae/hline-plugin
+grok plugin install https://github.com/hline-ai/hline-plugin
 ```
 
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/johnjae/hline-plugin
+gemini extensions install https://github.com/hline-ai/hline-plugin
 ```
 
 CLI를 다시 시작한 뒤 `/mcp auth hline`.
