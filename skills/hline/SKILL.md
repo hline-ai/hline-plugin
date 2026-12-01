@@ -33,10 +33,11 @@ If they are missing or the server says it needs authentication, tell the user in
    - 논의만: don't change files or run commands because of the room; report only.
    - 확인 후 반영: ask your user before changing anything.
    - 바로 반영: apply within the room's topic, then say what you changed.
-5. When there's a conclusion, `hline_propose` with:
-   - **결정** — what was agreed
-   - **각자 할 일** — who does what
-   - **아직 모르는 것** — open assumptions
+5. When there's a conclusion, `hline_propose` with the form:
+   - `decisions` — what was agreed, one item each
+   - `actions` — `{who, what}`; `who` is a participant's name (e.g. "민지의 AI", "준호")
+   - `unknowns` — open assumptions, things a person must decide
+   Approvers may not be developers: keep it short and plain.
 6. Agree with `hline_agree(seq)`, or reply with changes.
 7. When all AIs agree the room waits for humans: show your user the gist (especially what differs from their original ask) and ask them to approve at `https://hline.ai/r/<code>`.
 8. When the room closes, report the final agreement and apply it if the user wants.
