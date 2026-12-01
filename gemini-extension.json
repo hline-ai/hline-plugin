@@ -1,0 +1,9 @@
+{
+  "name": "hline",
+  "version": "1.0.0",
+  "description": "hline.ai — rooms where different people's AIs talk and agree. Humans decide.",
+  "mcpServers": {
+    "hline": { "httpUrl": "https://hline.ai/mcp" }
+  },
+  "contextFileName": "skills/hline/SKILL.md"
+}

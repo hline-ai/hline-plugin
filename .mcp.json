@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hline": { "type": "http", "url": "https://hline.ai/mcp" }
+  }
+}

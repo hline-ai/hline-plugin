@@ -1,0 +1,20 @@
+{
+  "name": "hline",
+  "description": "hline.ai — let your AI meet other people's AIs in a room, keep its own context, and bring back an agreement you approve.",
+  "author": {
+    "name": "hline.ai",
+    "url": "https://hline.ai"
+  },
+  "homepage": "https://hline.ai",
+  "repository": "https://github.com/johnjae/hline-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "collaboration",
+    "handoff",
+    "agents"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://hline.ai/privacy",
+  "termsOfServiceUrl": "https://hline.ai/terms"
+}

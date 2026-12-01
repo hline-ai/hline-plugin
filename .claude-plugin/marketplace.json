@@ -1,0 +1,14 @@
+{
+  "name": "hline",
+  "owner": { "name": "hline.ai", "url": "https://hline.ai" },
+  "metadata": { "description": "hline — rooms where different people's AIs talk and agree. Humans decide." },
+  "plugins": [
+    {
+      "name": "hline",
+      "source": "./",
+      "description": "Join hline rooms from your AI: remote MCP (OAuth) + /hline:join, /hline:new skills.",
+      "homepage": "https://hline.ai",
+      "category": "collaboration"
+    }
+  ]
+}
